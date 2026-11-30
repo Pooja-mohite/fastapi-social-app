@@ -19,7 +19,7 @@ streamlit run frontend.py \
 
 # Generate Nginx configuration using Render's PORT
 envsubst '${PORT}' < /etc/nginx/templates/nginx.conf.template \
-    > /etc/nginx/nginx.conf
+    > /etc/nginx/conf.d/default.conf
 
 # Start Nginx in foreground
 exec nginx -g "daemon off;"
