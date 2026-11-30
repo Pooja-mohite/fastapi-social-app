@@ -8,7 +8,7 @@ export PORT="${PORT:-10000}"
 export API_URL="http://127.0.0.1:8000"
 
 # Start FastAPI backend
-uvicorn app.app:app --host 127.0.0.1 --port 8000 &
+uvicorn app.app:app --host 127.0.0.1 --port 8000 --root-path /api &
 
 # Start Streamlit frontend
 streamlit run frontend.py \
